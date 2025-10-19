@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CollegeFeePaymentApp</string>
+    <string name="payment_successful">Payment Successful! Amount: ₹%s</string>
+    <string name="reminder_cancelled">Payment reminder cancelled</string>
+    <string name="payment_cancelled">Payment cancelled</string>
+    <string name="registration_successful">Registration Successful!</string>
+    <string name="login_successful">Login Successful!</string>
+    <string name="invalid_credentials">Invalid Email or Password.</string>
+    <string name="please_fill_all_fields">Please fill all fields.</string>
+</resources>
